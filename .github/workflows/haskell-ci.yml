@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     steps:
-      - uses: haskell-actions/setup@v2
+      - uses: haskell-actions/setup@32491538473d282b03c60123adbd44def9677079 # v2
         with:
           ghc-version: '9.10.3' # Exact version of ghc to use
 
